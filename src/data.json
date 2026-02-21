@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Global Tech Growth", "risk": "High", "esg_score": 85 },
+  { "id": 2, "name": "Sustainable Energy Fund", "risk": "Medium", "esg_score": 98 },
+  { "id": 3, "name": "Conservative Bond Fund", "risk": "Low", "esg_score": 60 }
+]
